@@ -1,0 +1,10 @@
+*{
+box-sizing: border-box;
+}
+nav img {
+    width: 10px;
+    height: 10px;
+}
+nav{
+    background: linear-gradient(90deg, #666);
+}
